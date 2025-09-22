@@ -1,0 +1,7 @@
+{
+  "DB_DRIVER": "ODBC Driver 17 for SQL Server",
+  "DB_SERVER": "KATHAN-450100-1\\SQLEXPRESS",
+  "DB_DATABASE": "COSEC",
+  "DB_USERNAME": "sa",
+  "DB_PASSWORD": "Matrix_1"
+}

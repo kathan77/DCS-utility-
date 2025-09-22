@@ -1,0 +1,7 @@
+pymodbus
+requests
+openpyxl
+pyserial
+pyinstaller
+pyodbc
+donenv
